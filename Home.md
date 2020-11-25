@@ -1,0 +1,1 @@
+## Please visit: [https://github.bimvalen.se/docs/](https://github.bimvalen.se/docs/)
