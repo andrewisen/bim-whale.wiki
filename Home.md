@@ -1,1 +1,1 @@
-## Please visit: [https://github.bimvalen.se/docs/](https://github.bimvalen.se/docs/)
+## Please visit: [https://andrewisen.gitbook.io/bim-whale/](https://andrewisen.gitbook.io/bim-whale/)
